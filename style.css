@@ -578,10 +578,6 @@ html.dark .tech-group-title {
 html.dark .tech-name {
     color: #adb5bd;
 }
-/* El logo de Next.js es negro; invertirlo en modo oscuro */
-html.dark .tech-card img.invert-dark {
-    filter: invert(1);
-}
 html.dark .tech-card {
     background-color: #1e293b;
     box-shadow: 0 2px 8px rgba(255,255,255,0.05);
